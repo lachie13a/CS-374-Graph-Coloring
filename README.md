@@ -8,10 +8,7 @@ This project also includes a data generator, which allows for an `n` amount of s
 This project takes the assumption that a students visits all of their assigned sections in a singular day, and does not accommodate for sections that may only meet on a weekly, bi-weekly, or tri-weekly occurance.
 
 ### Requirements:
-`pip install pandas`
-`pip install networkx`
-`pip install matplotlib`
-`pip install scipy`
+`pip install pandas networkx matplotlib scipy`
 
 *Created and tested with Python 3.12.0*
 
