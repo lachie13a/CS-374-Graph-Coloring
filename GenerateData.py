@@ -2,11 +2,11 @@ import csv
 import random
 
 # Config
-students = 100
-sections = 8
+students = 2400
+sections = 750
 sectionTimes = [30, 45, 60] # mins
 
-studentMinSections = 3
+studentMinSections = 1
 studentMaxSections = 5
 
 studentOutput = "students.csv"

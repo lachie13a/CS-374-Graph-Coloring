@@ -9,6 +9,9 @@ This project takes the assumption that a students visits all of their assigned s
 
 ### Requirements:
 `pip install pandas`
+`pip install networkx`
+`pip install matplotlib`
+`pip install scipy`
 
 *Created and tested with Python 3.12.0*
 
@@ -16,3 +19,12 @@ This project takes the assumption that a students visits all of their assigned s
 Run `GenerateData.py` to generate data to `students.csv` and `sections.csv` files (parameters for generation can be edited at the top of the script)
 
 Run `main.py` to run the graph coloring algorithm, where the script will output the minimum amount of classrooms required to accommodate all students and sections. It will also output a "global schedule" of what sections are running at what time in what room. There is configuration at the top of the file which allows the changing start and end times for scheduling, and other needs.
+
+### Included Datasets:
+Certain datasets from presentation are included to be able to replicate results, such as figures and graphs.
+
+#### 100-30:
+Meant to represent 100 students that are in 30 sections. This dataset requires 10 timeslots, and 4 unique classrooms.
+
+#### 2400-750:
+Meant to represent 2400 students that are in 750 sections (something close to SMC in the Fall of 2026). This dataset requires 12 timeslots, and 84 unique classrooms.
